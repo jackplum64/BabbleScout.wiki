@@ -2,6 +2,7 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
+| [BabbleRack 2.6.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.1) | 2026-12-22 | Pre-release, not yet played |
 | [BabbleRack 2.6.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.0) | 2026-12-22 | Current |
 | [BabbleRack 2.5.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.5.0) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.4.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.4.0) | 2026-12-22 | Pre-release, superseded |
@@ -13,6 +14,11 @@
 | [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 2.6.0 to 2.6.1 (pre-release)
+- Autopilot no longer gets stuck before a reroll, or on a second copy of a modifier
+- Autopilot says what it is waiting for
+- Nine more relics get an estimate, 73 of 113
 
 ## Changes from 2.5.0 to 2.6.0
 - Harvesters are no longer placed where they can't reach a resource

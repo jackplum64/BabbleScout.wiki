@@ -1,7 +1,7 @@
 # Known limits
 
 ## Mod 2.6.0
-- **Autopilot can stop on a step for up to four minutes without saying why.** Doing the step yourself, or playing any word, gets it going again. A fix is being made. Older versions do this too.
+- **Autopilot can stop on a step for up to four minutes without saying why.** Doing the step yourself, or playing any word, gets it going again. Older versions do this too. Fixed in the 2.6.1 pre-release.
 - **Versions before 2.6.0 can place a harvester where no resource node is in reach**, so it mines nothing. Update to 2.6.0.
 - **The forecast on a plan is pessimistic about losses.** It expects more lost buildings than really fall, and can differ from what Lenses shows.
 - Some game mechanics are simplified or missing in the combat forecast, including poison, aura reach, splash and slow, several enemy traits and many relic effects.
