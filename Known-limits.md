@@ -1,7 +1,7 @@
 # Known limits
 
 ## Mod 2.3.0
-- **The planner can place a harvester where no resource node is in reach**, so it mines nothing. This affects a few short-reach harvester words, such as NET, NAP and ZOO, so check the range of a new harvester. 2.5.0 does this too; a fix is being tested.
+- **The planner can place a harvester where no resource node is in reach**, so it mines nothing. This affects a few short-reach harvester words, such as NET, NAP and ZOO, so check the range of a new harvester. 2.5.0 does this too. Fixed in the 2.6.0 pre-release.
 - **The forecast is pessimistic about losses.** Over 38 recorded waves it predicted 51 lost buildings where 9 were lost.
 - Some game mechanics are simplified or missing in the combat forecast, including poison, aura reach, splash and slow, several enemy traits and many relic effects.
 - Relic estimates cover 21 of 113.
