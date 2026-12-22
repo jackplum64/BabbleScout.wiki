@@ -1,0 +1,27 @@
+# Releases and changes
+
+| Release | Date | Notes |
+| --- | --- | --- |
+| [BabbleRack 2.1.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.1.1) | 2026-12-22 | Current |
+| [BabbleRack 2.0.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.0.0) | 2026-12-21 | First mod release |
+| [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
+| [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
+| [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 2.0.0 to 2.1.1
+
+**New**
+- Live search progress in the panel
+- Enemy counts recorded on levels below difficulty 6
+- Move, swap or delete buildings as part of a plan
+- Level and starting lineup advice
+- Level rules, open quests and enemy paths taken into account
+- Reroll advice
+- Purchases, letter cards, relics and quest rewards in the panel, with Favorite and Avoid
+- Single play hover cards and aura filters
+- Autopilot
+
+**Fixed**
+- Moving a building onto a bonus square no longer leads to moves that weaken towers
+- Rack prices, nodes that looked empty while mined, and the ore saving target
+- Burn auras were about 1.6 times too strong
