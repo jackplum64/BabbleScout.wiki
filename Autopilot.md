@@ -15,5 +15,10 @@ Autopilot needs the Solver setting on **Full**.
 - Relics you marked Avoid come last.
 - If a draft holds nothing acceptable, it stops so you can choose.
 
+## Batch runs
+On the level picker, choose 1 to 100 games, a difficulty, quick or deep search and which starters to use. The autopilot plays random levels one after the other and records each on your computer. **Stop batch** or F5 ends it, and a batch that was cut off can go on after a restart.
+
+Nothing in a batch counts: no score, first clear, achievement or communal contribution is sent, wins unlock nothing and your save files stay as they were. **Restart the game before you play yourself.** A won level in a batch has not yet been seen in the game, so that case is tested only against a stand-in.
+
 ## Stopping it
-Press **Stop autopilot** or F5. It also stops when the level ends, when you open the game menu, when an action fails or when something unexpected stays on screen, and says why. It is always off when the game starts.
+Press **Stop autopilot** or F5. It also stops when the level ends, when you open the game menu (in a batch run that only pauses), when an action fails or when something unexpected stays on screen, and says why. It is always off when the game starts.

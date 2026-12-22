@@ -2,13 +2,13 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
-| [BabbleRack 2.8.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.0) | 2026-12-22 | Pre-release, words to master |
+| [BabbleRack 2.8.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.0) | 2026-12-22 | Current |
 | [BabbleRack 2.7.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.7.0) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.6.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.1) | 2026-12-22 | Pre-release, superseded |
-| [BabbleRack 2.6.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.0) | 2026-12-22 | Current |
+| [BabbleRack 2.6.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.0) | 2026-12-22 | Previous |
 | [BabbleRack 2.5.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.5.0) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.4.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.4.0) | 2026-12-22 | Pre-release, superseded |
-| [BabbleRack 2.3.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.3.0) | 2026-12-22 | Previous |
+| [BabbleRack 2.3.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.3.0) | 2026-12-22 | Older |
 | [BabbleRack 2.2.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.2.1) | 2026-12-22 | Older |
 | [BabbleRack 2.2.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.2.0) | 2026-12-22 | Older |
 | [BabbleRack 2.1.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.1.1) | 2026-12-22 | Older |
@@ -17,7 +17,7 @@
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
 
-## Changes from 2.7.0 to 2.8.0 (pre-release)
+## Changes from 2.7.0 to 2.8.0
 - The level picker suggests words to master and the challenge to play next
 - Batch runs can take the best starting words each level allows, and pause while the game menu is open
 - Mastered words, enemy spawn times and math level counts now follow the game
