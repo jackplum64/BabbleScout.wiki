@@ -2,7 +2,8 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
-| [BabbleRack 2.6.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.1) | 2026-12-22 | Pre-release, not yet played |
+| [BabbleRack 2.7.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.7.0) | 2026-12-22 | Pre-release, adds batch runs |
+| [BabbleRack 2.6.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.1) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.6.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.0) | 2026-12-22 | Current |
 | [BabbleRack 2.5.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.5.0) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.4.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.4.0) | 2026-12-22 | Pre-release, superseded |
@@ -14,6 +15,10 @@
 | [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 2.6.1 to 2.7.0 (pre-release)
+- Batch runs: play 1 to 100 games on autopilot for recordings, with nothing counted or sent to the game's server. Not yet seen with a won level
+- The recording of a won level includes its last wave
 
 ## Changes from 2.6.0 to 2.6.1 (pre-release)
 - Autopilot no longer gets stuck before a reroll, or on a second copy of a modifier
