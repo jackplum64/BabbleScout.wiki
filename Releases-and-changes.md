@@ -20,7 +20,7 @@
 ## Changes from 2.7.0 to 2.8.0
 - The level picker suggests words to master and the challenge to play next
 - Batch runs can take the best starting words each level allows, and pause while the game menu is open
-- Mastered words, enemy spawn times and math level counts now follow the game
+- Mastered words and enemy spawn times now follow the game
 
 ## Changes from 2.6.1 to 2.7.0 (pre-release)
 - Batch runs: play 1 to 100 games on autopilot for recordings, with nothing counted or sent to the game's server. Not yet seen with a won level
