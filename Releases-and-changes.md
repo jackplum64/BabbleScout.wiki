@@ -2,11 +2,11 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
-| [BabbleRack 2.6.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.0) | 2026-12-22 | Pre-release, not yet played |
+| [BabbleRack 2.6.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.0) | 2026-12-22 | Current |
 | [BabbleRack 2.5.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.5.0) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.4.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.4.0) | 2026-12-22 | Pre-release, superseded |
-| [BabbleRack 2.3.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.3.0) | 2026-12-22 | Current |
-| [BabbleRack 2.2.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.2.1) | 2026-12-22 | Previous |
+| [BabbleRack 2.3.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.3.0) | 2026-12-22 | Previous |
+| [BabbleRack 2.2.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.2.1) | 2026-12-22 | Older |
 | [BabbleRack 2.2.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.2.0) | 2026-12-22 | Older |
 | [BabbleRack 2.1.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.1.1) | 2026-12-22 | Older |
 | [BabbleRack 2.0.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.0.0) | 2026-12-21 | First mod release |
@@ -14,7 +14,7 @@
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
 
-## Changes from 2.5.0 to 2.6.0 (pre-release)
+## Changes from 2.5.0 to 2.6.0
 - Harvesters are no longer placed where they can't reach a resource
 - 43 more relics get an estimate, 64 of 113
 - A deeper search shows the best plan so far, and answers with it if time runs out
