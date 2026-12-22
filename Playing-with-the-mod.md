@@ -5,7 +5,7 @@
 - **Plan panel**: the steps in order, with buttons to act on them.
 - **Single plays**: the best individual words by role.
 
-Drag a window by its header.
+Drag a window by its header. Clicks, drags and scrolling on a window don't reach the map behind it.
 
 ## Keys
 

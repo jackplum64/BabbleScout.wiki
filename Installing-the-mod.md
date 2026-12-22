@@ -2,15 +2,15 @@
 
 ## What you need
 - A Mac with macOS 12 or newer, Apple silicon or Intel
-- Towers of Babble from Steam. BabbleRack 2.2.0 is made for Patch 4, version 253
+- Towers of Babble from Steam. BabbleRack 2.2.1 is made for Patch 4, version 253
 - [Python 3.9 or newer](https://www.python.org/downloads/macos/)
 
 ## Steps
 1. Quit the game.
-2. Download [BabbleRack-2.2.0.zip](https://github.com/jackplum64/BabbleScout/releases/download/v2.2.0/BabbleRack-2.2.0.zip) and unzip it in Downloads.
+2. Download [BabbleRack-2.2.1.zip](https://github.com/jackplum64/BabbleScout/releases/download/v2.2.1/BabbleRack-2.2.1.zip) and unzip it in Downloads.
 3. The download is not notarized, so macOS will block it. In Terminal, run:
 
-       xattr -dr com.apple.quarantine ~/Downloads/BabbleRack-2.2.0
+       xattr -dr com.apple.quarantine ~/Downloads/BabbleRack-2.2.1
 
    This removes the download block from that folder only. Do it only for a download you trust.
 4. Double-click **Install-Mod.command**.

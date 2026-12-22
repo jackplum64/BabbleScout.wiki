@@ -1,6 +1,6 @@
 # Known limits
 
-## Mod 2.2.0
+## Mod 2.2.1
 - **The forecast is pessimistic about losses.** Over 38 recorded waves it predicted 51 lost buildings where 9 were lost.
 - Some game mechanics are simplified or missing in the combat forecast, including poison, aura reach, splash and slow, several enemy traits and many relic effects.
 - Relic estimates cover 21 of 113.
