@@ -2,6 +2,7 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
+| [BabbleRack 2.8.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.1) | 2026-12-22 | Pre-release, not yet played |
 | [BabbleRack 2.8.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.0) | 2026-12-22 | Current |
 | [BabbleRack 2.7.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.7.0) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.6.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.1) | 2026-12-22 | Pre-release, superseded |
@@ -16,6 +17,10 @@
 | [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 2.8.0 to 2.8.1 (pre-release)
+- A deeper search is faster, with the same answers
+- Words to master suggest the word-alone challenge first on every difficulty
 
 ## Changes from 2.7.0 to 2.8.0
 - The level picker suggests words to master and the challenge to play next
