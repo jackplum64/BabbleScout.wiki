@@ -2,11 +2,18 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
-| [BabbleRack 2.1.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.1.1) | 2026-12-22 | Current |
+| [BabbleRack 2.2.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.2.0) | 2026-12-22 | Current |
+| [BabbleRack 2.1.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.1.1) | 2026-12-22 | Previous |
 | [BabbleRack 2.0.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.0.0) | 2026-12-21 | First mod release |
 | [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 2.1.1 to 2.2.0
+- Lenses: enemy paths, tower cover heatmaps and tower ranges
+- Solver setting: Full, Single plays only, or Off
+- Talent recommendations with an Equip button
+- A tip naming owned relics the forecast leaves out
 
 ## Changes from 2.0.0 to 2.1.1
 

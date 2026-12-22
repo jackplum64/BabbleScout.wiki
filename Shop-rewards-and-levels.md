@@ -9,7 +9,7 @@ Rack and harvest upgrades show what each is worth over the waves left. If one is
 Cards are scored for this rack and for later words. Each card has one free reroll, and the panel says which to use.
 
 ## Relics
-The planner estimates 21 of the 113 relics. For the others it shows the game's description. Mark any relic **Favorite** or **Avoid**; your choice comes first and is remembered.
+The planner estimates 21 of the 113 relics. For the others it shows the game's description. Mark any relic **Favorite** or **Avoid**; your choice comes first and is remembered. A tip names any relic you own that the forecast leaves out.
 
 ## Major quests
 The panel compares a bonus for every building with a third modifier slot, and names the building that should get the slot.
@@ -19,3 +19,6 @@ On the word entry screen it ranks three playable levels whose towers you have no
 
 ## Starting lineup
 Each level preview suggests starters from what you have unlocked. **Equip recommended lineup** fills the preview slots. Check them before you start.
+
+## Talents
+The screens before a level recommend librarian and communal talents, and **Equip recommended talents** sets them. The recommendations come from a small set of simulated games, and a pick you already have stays unless another wins clearly more often. Poison, burn, minor quest, building and hint talents are ranked by judgment, and the panel says so.

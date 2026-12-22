@@ -2,6 +2,8 @@
 
 **Autopilot** in the plan panel plays the rest of the level after one click. Each wave it claims quests, buys and picks relics and letter cards, rerolls when advised, plays the best plan, spends leftover wood and starts the wave. **Deep search** makes it search each turn harder, which can take a minute or more late in a run.
 
+Autopilot needs the Solver setting on **Full**.
+
 ## Read this first
 - It never asks. It takes the top recommendation even when that spends resources, deletes a building or no plan holds the wave.
 - The game submits autopilot clears to its online leaderboards like any other clear.

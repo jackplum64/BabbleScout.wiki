@@ -2,6 +2,7 @@
 
 ## Mod
 - Runs and settings are stored in `~/Library/Application Support/BabbleRack` and are not uploaded.
+- With the Solver setting **Off**, the mod does not read the game or record.
 - Turn recording off under **Model** in the companion, and delete old files from `runs/` whenever you like.
 - The game itself submits clears to its leaderboards as usual, including autopilot clears.
 

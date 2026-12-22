@@ -11,6 +11,7 @@ Unofficial planning tools for **Towers of Babble** on the Mac. Two tools share o
 - [Installing the mod](Installing-the-mod)
 - [Playing with the mod](Playing-with-the-mod)
 - [Shop, rewards and levels](Shop-rewards-and-levels)
+- [Lenses](Lenses)
 - [Autopilot](Autopilot)
 - [Companion app](Companion-app)
 

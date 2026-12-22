@@ -19,6 +19,8 @@ Drag a window by its header.
 | F9 | Plan panel |
 | F10 | Ghosts on the board |
 | F5 | Stop the autopilot |
+| F4 | Turn the solver off, or back on |
+| F2 | [Lenses](Lenses) |
 
 Hold **Fn** for F-keys on a Mac keyboard with media keys. Change keys under **Keybindings** in the panel.
 
@@ -29,6 +31,13 @@ A plan stays put while you move a building, type a word or fight, and ticks off 
 
 ## Acting on a plan
 **Build** and **Play** do one step when you click. If a plan needs an existing building moved, swapped or removed, the panel names it first. **Play all** handles that change before the remaining plays. A button reading **Delete + play** deletes a building, which is permanent. A changed target or refused move stops the queue, and **Stop** cancels what has not run.
+
+## Turning the solver down or off
+The **Solver** buttons are in the plan panel, in the Single plays window when it is the only one, and in the game menu (Escape) under **Keybindings**. Your choice is remembered.
+
+- **Full** runs everything.
+- **Single plays** only lists words you can build now: no plans, offer ratings, level advice, lenses or autopilot. It does much less work.
+- **Off** closes the engine. BabbleRack does not read the game, search or record, and only F4 and the Keybindings key work.
 
 ## Level rules and quests
 Plans follow the level's rules on which words count, modifier slots, the letter bag and enemies. A rule the planner does not know shows as a tip. Open quests raise the score of words that advance them. For a mystery word the planner uses the answer, which spoils the puzzle.

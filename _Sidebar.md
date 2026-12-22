@@ -4,6 +4,7 @@
 - [Install](Installing-the-mod)
 - [Playing](Playing-with-the-mod)
 - [Shop and levels](Shop-rewards-and-levels)
+- [Lenses](Lenses)
 - [Autopilot](Autopilot)
 - [Companion](Companion-app)
 
