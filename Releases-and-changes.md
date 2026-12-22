@@ -2,13 +2,19 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
-| [BabbleRack 2.2.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.2.1) | 2026-12-22 | Current |
-| [BabbleRack 2.2.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.2.0) | 2026-12-22 | Previous |
+| [BabbleRack 2.3.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.3.0) | 2026-12-22 | Current |
+| [BabbleRack 2.2.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.2.1) | 2026-12-22 | Previous |
+| [BabbleRack 2.2.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.2.0) | 2026-12-22 | Older |
 | [BabbleRack 2.1.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.1.1) | 2026-12-22 | Older |
 | [BabbleRack 2.0.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.0.0) | 2026-12-21 | First mod release |
 | [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 2.2.1 to 2.3.0
+- No more priority setting; plans match the old default, Balanced
+- Planning takes roughly 10% to 37% less processor work, with the same plans
+- "Buy relic" is no longer highlighted, because nothing has judged it
 
 ## Changes from 2.2.0 to 2.2.1
 - Fixed: clicks, drags and scrolling on BabbleRack's windows no longer move, zoom or place things on the map behind them
