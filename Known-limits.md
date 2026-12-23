@@ -4,13 +4,13 @@
 - **Mastery challenges were measured in simulated levels only.** The major quest was finished and the level won in 373 of 640 games, against 101 before.
 - **Three kinds of major quest were never finished there:** destroying buildings, buildings of three classes, and a metaword of 8 letters or more. The panel says so. Holding ore or crystal, cursed words and a word of 12 letters or more work in about a fifth to a third of the games.
 - **What deep search gains in levels won has not been measured**, and neither has its effect on how smoothly the game runs.
-- **No batch run has reached its last game in the real game.** One was stopped by hand in game 14, after 4 wins, and left the save and word files unchanged. That is one check on one Mac. It is not proven there that nothing is sent.
+- **Batch runs have had little use in the real game.** One has run to its end: 10 Abyssal levels with 3.0.0, 4 won, save and word files unchanged afterwards. That is one check on one Mac. It is not proven there that nothing is sent.
 - **After a batch, restart the game before you play yourself.** Until then, none of your own progress is saved or sent.
 - **The gain from Autopilot targeting: Strongest** was measured in simulated levels only. The real game may differ.
 - **The enemy count on math levels**, fixed in 2.10.0, has not been checked in a played game yet. No advice depends on it.
 - **The "defeated" and "lost" numbers on a plan are often far too pessimistic late in a level.** In three real games they called 11 of 35 won waves lost, one of them with 169 of 1,553 enemies defeated. Plans are ranked with the same estimate. The simulated fight in Lenses (F2) uses a better battle model. That model's forecast at the start of each wave was right about won or lost in all 37 waves.
 - **Score challenges on Very Easy and Easy levels** are out of reach.
-- **A deep search can take several seconds a turn late in a level**, and more on a busy Mac. In 14 recorded Abyssal games the slowest took 12 seconds. The quick plan is there meanwhile.
+- **A deep search can take several seconds a turn late in a level**, and more on a busy Mac. In recorded Abyssal games the slowest took 16 seconds. The quick plan is there meanwhile.
 - Some game mechanics are simplified or missing in the combat forecast, including poison, aura reach, splash and slow, several enemy traits and many relic effects.
 - Relic estimates cover 73 of 113.
 - Rack and harvest values are advice only.

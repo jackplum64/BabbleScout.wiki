@@ -35,7 +35,7 @@ Nothing in a batch counts: no score, first clear, achievement or communal contri
 
 A batch doesn't start if the game can't write its save, or if a game update keeps progress in a file BabbleRack doesn't know. On a game version that hasn't been checked, the batch menu says so and starting takes a second click.
 
-The longest batch in the real game so far, with 2.15.0, was stopped by hand in game 14 of 25. It had won 4 of 13 Abyssal levels, and the save and word files were unchanged afterwards. No batch has reached its last game there yet. That part is tested only against a stand-in.
+One batch has run to its end in the real game: 10 Abyssal levels with 3.0.0, 4 won, save and word files unchanged afterwards. That is one check on one Mac.
 
 ## Stopping it
 Press **Stop autopilot** or F5. It also stops, and says why:
