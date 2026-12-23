@@ -1,7 +1,7 @@
 # Known limits
 
 ## Mod 2.8.0
-- **Don't use batch runs in 2.7.0 to 2.13.0.** At the rank that counts Abyssal kills, a batch can lose up to 249 kills from just before it, and in rare cases, such as a power cut during a batch, the word files could be damaged. Normal play is not affected. A fix is coming in 2.13.1.
+- **Don't use batch runs in 2.7.0 to 2.13.0.** At the rank that counts Abyssal kills, a batch can lose up to 249 kills from just before it, and in rare cases, such as a power cut during a batch, the word files could be damaged. Normal play is not affected. Use [2.13.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.13.1) or newer for batches.
 - **Versions before 2.6.1 can leave Autopilot stuck on a step for up to four minutes.** Update to 2.8.0.
 - **Versions before 2.8.3 overrate armor auras and underrate harvest auras** in the planner.
 - **Before 2.10.0, enemies are undercounted on math levels**, in recordings and in the "n of n defeated" line. No advice depends on it. The 2.10.0 fix has not been checked in a played game yet.

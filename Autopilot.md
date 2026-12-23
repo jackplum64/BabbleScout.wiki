@@ -16,7 +16,7 @@ Autopilot needs the Solver setting on **Full**.
 - If a draft holds nothing acceptable, it stops so you can choose.
 
 ## Batch runs
-**Don't use batch runs in 2.7.0 to 2.13.0.** A batch can lose up to 249 Abyssal kills toward your rank and, rarely, damage your word files. A fix is coming in 2.13.1.
+**Don't use batch runs in 2.7.0 to 2.13.0.** A batch can lose up to 249 Abyssal kills toward your rank and, rarely, damage your word files. Use [2.13.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.13.1) or newer for batches.
 
 On the level picker, choose 1 to 100 games, a difficulty, quick or deep search and which starters to use. The autopilot plays random levels one after the other and records each on your computer. **Stop batch** or F5 ends it, and a batch that was cut off can go on after a restart.
 
