@@ -2,7 +2,8 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
-| [BabbleRack 2.12.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.12.0) | 2026-12-22 | Pre-release, not yet played |
+| [BabbleRack 2.13.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.13.0) | 2026-12-22 | Pre-release, not yet played |
+| [BabbleRack 2.12.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.12.0) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.11.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.11.0) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.10.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.10.0) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.9.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.9.0) | 2026-12-22 | Pre-release, superseded |
@@ -23,6 +24,10 @@
 | [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 2.12.0 to 2.13.0 (pre-release)
+- Batch runs: quit when done, several batches from one click, and levels played twice to compare two ways
+- The autopilot stops when a wave goes on for ten minutes
 
 ## Changes from 2.11.0 to 2.12.0 (pre-release)
 - Recordings show more of each wave, for comparing real games with the simulator
