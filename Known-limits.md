@@ -7,6 +7,7 @@
 - **What 3.1.0 and 3.2.0 added for batches and recordings has not been tried in the game yet**, challenge batches included.
 - **Batch runs have had little use in the real game.** One has run to its end: 10 Abyssal levels with 3.0.0, 4 won, save and word files unchanged afterwards. That is one check on one Mac. It is not proven there that nothing is sent.
 - **After a batch, restart the game before you play yourself.** Until then, none of your own progress is saved or sent.
+- **The planner gives most auras far too short a reach.** A 3-point heal aura reaches almost 4 tiles in the game, and the planner counts about 1. So it places heal, attack speed, harvest, armor, slow and burn buildings without seeing what they would cover. The simulated fight in Lenses (F2) and the practice battles use the game's reach. A fix is being tested.
 - **The gain from Autopilot targeting: Strongest** was measured in simulated levels only. The real game may differ.
 - **The enemy count on math levels**, fixed in 2.10.0, has not been checked in a played game yet. No advice depends on it.
 - **The "defeated" and "lost" numbers on a plan are often far too pessimistic late in a level.** In three real games they called 11 of 35 won waves lost, one of them with 169 of 1,553 enemies defeated. Plans are ranked with the same estimate. The simulated fight in Lenses (F2) uses a better battle model. That model's forecast at the start of each wave was right about won or lost in all 37 waves.
