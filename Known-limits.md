@@ -3,7 +3,7 @@
 ## Mod 2.8.0
 - **Versions before 2.6.1 can leave Autopilot stuck on a step for up to four minutes.** Update to 2.8.0.
 - **Versions before 2.8.3 overrate armor auras and underrate harvest auras** in the planner.
-- **On math levels, enemies are undercounted** in every version so far, in recordings and in the "n of n defeated" line. No advice depends on it. A fix is planned for 2.10.0.
+- **Before 2.10.0, enemies are undercounted on math levels**, in recordings and in the "n of n defeated" line. No advice depends on it. The 2.10.0 fix has not been checked in a played game yet.
 - **A won level in a batch run has not been seen in the game.** It is not confirmed there that nothing is sent then.
 - **Versions before 2.6.0 can place a harvester where no resource node is in reach**, so it mines nothing. Update to 2.8.0.
 - **The forecast on a plan is pessimistic about losses.** It expects more lost buildings than really fall, and can differ from what Lenses shows.

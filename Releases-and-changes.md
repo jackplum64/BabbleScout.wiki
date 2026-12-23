@@ -2,6 +2,7 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
+| [BabbleRack 2.10.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.10.0) | 2026-12-22 | Pre-release, not yet played |
 | [BabbleRack 2.9.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.9.0) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.8.3](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.3) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.8.2](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.2) | 2026-12-22 | Pre-release, superseded |
@@ -20,6 +21,10 @@
 | [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 2.9.0 to 2.10.0 (pre-release)
+- Main menu art, off until turned on in the Keys window (F6)
+- Fixed the enemy count on math levels and the forecast for the CAPITALIST relic
 
 ## Changes from 2.8.3 to 2.9.0 (pre-release)
 - The panel's colors are no longer washed out, and it is rearranged and reworded
