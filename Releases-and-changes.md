@@ -2,7 +2,8 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
-| [BabbleRack 2.8.2](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.2) | 2026-12-22 | Pre-release, not yet played |
+| [BabbleRack 2.8.3](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.3) | 2026-12-22 | Pre-release, not yet played |
+| [BabbleRack 2.8.2](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.2) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.8.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.1) | 2026-12-22 | Pre-release, superseded |
 | [BabbleRack 2.8.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.0) | 2026-12-22 | Current |
 | [BabbleRack 2.7.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.7.0) | 2026-12-22 | Pre-release, superseded |
@@ -18,6 +19,10 @@
 | [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 2.8.2 to 2.8.3 (pre-release)
+- The planner values armor and harvest auras as the game does
+- Restarting a level no longer confuses the autopilot or records a false loss
 
 ## Changes from 2.8.1 to 2.8.2 (pre-release)
 - Safer openings on levels with helpless civilians, and the autopilot stops before a wave that would probably kill one

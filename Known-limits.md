@@ -2,7 +2,7 @@
 
 ## Mod 2.8.0
 - **Versions before 2.6.1 can leave Autopilot stuck on a step for up to four minutes.** Update to 2.8.0.
-- **The planner overrates armor auras and underrates harvest auras.** A fix is being tested.
+- **Versions before 2.8.3 overrate armor auras and underrate harvest auras** in the planner.
 - **A won level in a batch run has not been seen in the game.** It is not confirmed there that nothing is sent then.
 - **Versions before 2.6.0 can place a harvester where no resource node is in reach**, so it mines nothing. Update to 2.8.0.
 - **The forecast on a plan is pessimistic about losses.** It expects more lost buildings than really fall, and can differ from what Lenses shows.
