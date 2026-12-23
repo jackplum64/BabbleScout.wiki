@@ -2,8 +2,9 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
-| [BabbleRack 3.1.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.1.0) | 2026-12-23 | Current |
-| [BabbleRack 3.0.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.0.0) | 2026-12-23 | Previous |
+| [BabbleRack 3.2.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.2.0) | 2026-12-23 | Current |
+| [BabbleRack 3.1.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.1.0) | 2026-12-23 | Previous |
+| [BabbleRack 3.0.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.0.0) | 2026-12-23 | Superseded |
 | [BabbleRack 2.15.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.15.0) | 2026-12-23 | Superseded |
 | [BabbleRack 2.14.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.14.0) | 2026-12-23 | Superseded |
 | [BabbleRack 2.13.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.13.1) | 2026-12-23 | Superseded |
@@ -29,6 +30,13 @@
 | [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 3.1.0 to 3.2.0
+
+Plans for your own games are the same.
+
+- **Challenge batches:** under For tests, a batch can play your word mastery challenges, by major quest or by score.
+- Fixed: just after a win, the panel could briefly say a score challenge was missed when it was reached.
 
 ## Changes from 3.0.0 to 3.1.0
 

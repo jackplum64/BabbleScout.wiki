@@ -1,10 +1,10 @@
 # Known limits
 
-## Mod 3.1.0
+## Mod 3.2.0
 - **Mastery challenges were measured in simulated levels only.** The major quest was finished and the level won in 373 of 640 games, against 101 before.
 - **Three kinds of major quest were never finished there:** destroying buildings, buildings of three classes, and a metaword of 8 letters or more. The panel says so. Holding ore or crystal, cursed words and a word of 12 letters or more work in about a fifth to a third of the games.
 - **What deep search gains in levels won has not been measured**, and neither has its effect on how smoothly the game runs.
-- **What 3.1.0 added for batches and recordings has not been tried in the game yet.**
+- **What 3.1.0 and 3.2.0 added for batches and recordings has not been tried in the game yet**, challenge batches included.
 - **Batch runs have had little use in the real game.** One has run to its end: 10 Abyssal levels with 3.0.0, 4 won, save and word files unchanged afterwards. That is one check on one Mac. It is not proven there that nothing is sent.
 - **After a batch, restart the game before you play yourself.** Until then, none of your own progress is saved or sent.
 - **The gain from Autopilot targeting: Strongest** was measured in simulated levels only. The real game may differ.
@@ -22,7 +22,7 @@
 - Made for game Patch 4, versions 253 and 256. A later game update may break features. Don't start a batch after one until a BabbleRack release names the new version: a batch relies on how the game saves.
 
 ## Older versions
-Update to 3.1.0 if you have one of these.
+Update to 3.2.0 if you have one of these.
 - **Before 2.15.0:** the panels can run off the bottom of the screen, with the batch run buttons out of reach.
 - **2.7.0 to 2.13.0: don't use batch runs.** At the rank that counts Abyssal kills, a batch can lose up to 249 kills from just before it. In rare cases, such as a power cut during a batch, the word files could be damaged. Normal play is not affected.
 - **Before 2.10.0:** enemies are undercounted on math levels, in recordings and in the "n of n defeated" line. No advice depends on it.

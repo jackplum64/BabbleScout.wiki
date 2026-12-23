@@ -30,6 +30,7 @@ On the level picker, choose 1 to 100 games, a difficulty, quick or deep search a
 - **Add to a list** puts up to six batches behind one click on **Start the list**.
 - **Quit the game when done** is off until you turn it on. The game then quits half a minute after the last batch, unless you choose **Keep the game open**. The result is shown on the level picker at the next start.
 - **For tests** has the targeting for the batch and **Play each level twice**, which plays the same levels two ways: targeting, starters, early wood, early income, search depth or practice battles. A few levels can't show which way is better. **By wave**, next to Nearest and Strongest, draws one of the two by chance for each wave, so the recordings show in which waves each one helps.
+- **Word mastery challenges** (from librarian rank 5) makes the batch play only your major quest or score challenges, each with its word among the starters. A challenge's level is as hard as its word, so you need a word of that difficulty. Endless isn't played, and none of it counts for your words.
 - If the game's "In Background" setting is on "Reduce to 30 fps", the batch menu says so: waves played while you use another app compare less well. The result says how many waves ran slow.
 
 Nothing in a batch counts: no score, first clear, achievement or communal contribution is sent, wins unlock nothing and your save files stay as they were. **Restart the game before you play yourself.** Until then, none of your own progress is saved or sent.
