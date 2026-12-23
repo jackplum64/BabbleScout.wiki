@@ -27,7 +27,9 @@ Hold **Fn** for F-keys on a Mac keyboard with media keys. Change keys under **Ke
 ## Plans
 A plan stays put while you move a building, type a word or fight, and ticks off steps as you follow it. Any other change on the board starts a new search, usually done in well under a tenth of a second.
 
-**Search deeper** checks 25 to 100 times as many moves. It takes a few seconds to over a minute late in a run. Changing the board stops it.
+Then a deeper search starts by itself. It checks 25 to 100 times as many moves and may replace the plan. Half of these searches take under half a second, but late in a level they can take several seconds, and more on a busy Mac. You can play the quick plan meanwhile: picking up a word, changing the board or starting the wave stops the search, and the plan stays.
+
+The **Search: deep** button in the plan panel switches to **Search: quick**. Then a deeper search runs only when you click **Search deeper now**.
 
 ## Acting on a plan
 **Build** and **Play** do one step when you click. If a plan needs an existing building moved, swapped or removed, the panel names it first. **Play all** handles that change before the remaining plays. A button reading **Delete + play** deletes a building, which is permanent. A changed target or refused move stops the queue, and **Stop** cancels what has not run.
@@ -41,6 +43,11 @@ The **Solver** buttons are in the plan panel, in the Single plays window when it
 
 ## Level rules and quests
 Plans follow the level's rules on which words count, modifier slots, the letter bag and enemies. A rule the planner does not know shows as a tip. Open quests raise the score of words that advance them. For a mystery word the planner uses the answer, which spoils the puzzle.
+
+## Mastery challenges
+In a level you started for a mastery challenge, plans work toward it, and the panel shows how far it is. Some quests count a word as soon as you make it. A step can then say **make only**: the word stays in your inventory and needs no square. For long or cursed words the planner may suggest a rack reroll that costs ore.
+
+If a major quest is of a kind the planner never finished in simulated games, the panel says so. See [Known limits](Known-limits).
 
 ## Harvesters and enemy paths
 On a live level the planner works out the next wave and the path from each entrance. A harvester that enemies would reach before your towers can stop them is treated as lost.

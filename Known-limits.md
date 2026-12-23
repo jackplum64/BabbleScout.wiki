@@ -1,13 +1,16 @@
 # Known limits
 
-## Mod 2.8.0
-- **Don't use batch runs in 2.7.0 to 2.13.0.** At the rank that counts Abyssal kills, a batch can lose up to 249 kills from just before it, and in rare cases, such as a power cut during a batch, the word files could be damaged. Normal play is not affected. Use [2.13.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.13.1) or newer for batches.
-- **Versions before 2.6.1 can leave Autopilot stuck on a step for up to four minutes.** Update to 2.8.0.
-- **Versions before 2.8.3 overrate armor auras and underrate harvest auras** in the planner.
-- **Before 2.10.0, enemies are undercounted on math levels**, in recordings and in the "n of n defeated" line. No advice depends on it. The 2.10.0 fix has not been checked in a played game yet.
-- **A won level in a batch run has not been seen in the game.** It is not confirmed there that nothing is sent then.
-- **Versions before 2.6.0 can place a harvester where no resource node is in reach**, so it mines nothing. Update to 2.8.0.
-- **The forecast on a plan is pessimistic about losses.** It expects more lost buildings than really fall, and can differ from what Lenses shows.
+## Mod 3.0.0
+- **Mastery challenges were measured in simulated levels only.** The major quest was finished and the level won in 373 of 640 games, against 101 before.
+- **Three kinds of major quest were never finished there:** destroying buildings, buildings of three classes, and a metaword of 8 letters or more. The panel says so. Holding ore or crystal, cursed words and a word of 12 letters or more work in about a fifth to a third of the games.
+- **What deep search gains in levels won has not been measured**, and neither has its effect on how smoothly the game runs.
+- **No batch run has reached its last game in the real game.** One was stopped by hand in game 14, after 4 wins, and left the save and word files unchanged. That is one check on one Mac. It is not proven there that nothing is sent.
+- **After a batch, restart the game before you play yourself.** Until then, none of your own progress is saved or sent.
+- **The gain from Autopilot targeting: Strongest** was measured in simulated levels only. The real game may differ.
+- **The enemy count on math levels**, fixed in 2.10.0, has not been checked in a played game yet. No advice depends on it.
+- **The "defeated" and "lost" numbers on a plan are often far too pessimistic late in a level.** In three real games they called 11 of 35 won waves lost, one of them with 169 of 1,553 enemies defeated. Plans are ranked with the same estimate. The simulated fight in Lenses (F2) uses a better battle model. That model's forecast at the start of each wave was right about won or lost in all 37 waves.
+- **Score challenges on Very Easy and Easy levels** are out of reach.
+- **A deep search can take several seconds a turn late in a level**, and more on a busy Mac. In 14 recorded Abyssal games the slowest took 12 seconds. The quick plan is there meanwhile.
 - Some game mechanics are simplified or missing in the combat forecast, including poison, aura reach, splash and slow, several enemy traits and many relic effects.
 - Relic estimates cover 73 of 113.
 - Rack and harvest values are advice only.
@@ -15,7 +18,17 @@
 - Lenses are predictions, and enemy paths end at the first building.
 - Autopilot has had little real use.
 - Mac only, and not notarized.
-- Made for game Patch 4, version 253. A game update may break features.
+- Made for game Patch 4, versions 253 and 256. A later game update may break features. Don't start a batch after one until a BabbleRack release names the new version: a batch relies on how the game saves.
+
+## Older versions
+Update to 3.0.0 if you have one of these.
+- **Before 2.15.0:** the panels can run off the bottom of the screen, with the batch run buttons out of reach.
+- **2.7.0 to 2.13.0: don't use batch runs.** At the rank that counts Abyssal kills, a batch can lose up to 249 kills from just before it. In rare cases, such as a power cut during a batch, the word files could be damaged. Normal play is not affected.
+- **Before 2.10.0:** enemies are undercounted on math levels, in recordings and in the "n of n defeated" line. No advice depends on it.
+- **Before 2.9.0:** the panel's colors look washed out.
+- **Before 2.8.3:** the planner overrates armor auras and underrates harvest auras.
+- **Before 2.6.1:** Autopilot can get stuck on a step for up to four minutes.
+- **Before 2.6.0:** the planner can place a harvester where no resource node is in reach, so it mines nothing.
 
 ## Web app
 - Screen and photo reading can misread letters, terrain or buildings. Check before acting.
