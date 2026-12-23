@@ -2,7 +2,8 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
-| [BabbleRack 3.0.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.0.0) | 2026-12-23 | Current |
+| [BabbleRack 3.1.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.1.0) | 2026-12-23 | Current |
+| [BabbleRack 3.0.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.0.0) | 2026-12-23 | Previous |
 | [BabbleRack 2.15.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.15.0) | 2026-12-23 | Superseded |
 | [BabbleRack 2.14.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.14.0) | 2026-12-23 | Superseded |
 | [BabbleRack 2.13.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.13.1) | 2026-12-23 | Superseded |
@@ -14,10 +15,10 @@
 | [BabbleRack 2.8.3](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.3) | 2026-12-22 | Superseded |
 | [BabbleRack 2.8.2](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.2) | 2026-12-22 | Superseded |
 | [BabbleRack 2.8.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.1) | 2026-12-22 | Superseded |
-| [BabbleRack 2.8.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.0) | 2026-12-22 | Previous |
+| [BabbleRack 2.8.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.8.0) | 2026-12-22 | Superseded |
 | [BabbleRack 2.7.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.7.0) | 2026-12-22 | Superseded |
 | [BabbleRack 2.6.1](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.1) | 2026-12-22 | Superseded |
-| [BabbleRack 2.6.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.0) | 2026-12-22 | Previous |
+| [BabbleRack 2.6.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.6.0) | 2026-12-22 | Superseded |
 | [BabbleRack 2.5.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.5.0) | 2026-12-22 | Superseded |
 | [BabbleRack 2.4.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.4.0) | 2026-12-22 | Superseded |
 | [BabbleRack 2.3.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.3.0) | 2026-12-22 | Older |
@@ -28,6 +29,14 @@
 | [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 3.0.0 to 3.1.0
+
+A small version for batch runs and recordings. Plans for your own games are the same.
+
+- **By wave:** a batch test that draws Nearest or Strongest by chance for each wave.
+- The batch menu says when the game is set to drop to 30 frames a second in the background, and the result says how many waves ran slow.
+- Recordings hold your buildings' health at each wave's start, lowest point and end, what the forecast expected, and expected damage to bosses.
 
 ## Changes from 2.15.0 to 3.0.0
 - Word mastery challenges: plans and the autopilot work toward the staged challenge, and the level picker names the major quest beforehand
