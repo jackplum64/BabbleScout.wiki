@@ -2,8 +2,9 @@
 
 | Release | Date | Notes |
 | --- | --- | --- |
-| [BabbleRack 3.2.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.2.0) | 2026-12-23 | Current |
-| [BabbleRack 3.1.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.1.0) | 2026-12-23 | Previous |
+| [BabbleRack 3.3.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.3.0) | 2026-12-23 | Current |
+| [BabbleRack 3.2.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.2.0) | 2026-12-23 | Previous |
+| [BabbleRack 3.1.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.1.0) | 2026-12-23 | Superseded |
 | [BabbleRack 3.0.0](https://github.com/jackplum64/BabbleScout/releases/tag/v3.0.0) | 2026-12-23 | Superseded |
 | [BabbleRack 2.15.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.15.0) | 2026-12-23 | Superseded |
 | [BabbleRack 2.14.0](https://github.com/jackplum64/BabbleScout/releases/tag/v2.14.0) | 2026-12-23 | Superseded |
@@ -30,6 +31,16 @@
 | [Web app, final](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-21) | 2026-12-21 | Legacy |
 | [Web app, live watching](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15-live) | 2026-12-15 | History |
 | [Web app, first build](https://github.com/jackplum64/BabbleScout/releases/tag/webapp-2026-12-15) | 2026-12-15 | History |
+
+## Changes from 3.2.0 to 3.3.0
+
+- **The best way to play is the normal way.** Strongest targeting, more weight on early wood and harvesting, and practice battles for the best three plans are always on. In simulated Abyssal levels that won 782 of 2,000, against 326 for 3.2.0 as shipped. Plan options, Autopilot targeting and Plans tried in battle are gone.
+- **Every plan is fought first:** its kills and losses come from a practice battle.
+- **Lenses:** the predicted wave over time, auras, what each tower fires at, and the last real wave next to its prediction.
+- Planning takes about a quarter longer.
+- Fixed: recordings keep where enemies died.
+- Fixed: aura circles of a planned word have the game's size.
+- Fixed: in rare cases the simulator counted a building it had just placed as already destroyed.
 
 ## Changes from 3.1.0 to 3.2.0
 

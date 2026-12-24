@@ -9,12 +9,12 @@ Autopilot needs the Solver setting on **Full**.
 ## Read this first
 - It never asks. It takes the top recommendation even when that spends resources, deletes a building or no plan holds the wave.
 - The game submits autopilot clears to its online leaderboards like any other clear.
-- It has had little use in a real game. 3.0.0 has run a batch there, but its mastery challenge features have not been seen in a real game yet. In three recorded games with 2.14.0, all the same Nightmare level with a single starting word, it lost twice and won once. The win completed that word's word-alone mastery challenge, and the autopilot also finished and claimed the major quest.
+- It has had little use in a real game. 3.0.0 has run a batch there, but its mastery challenge features have not been seen in a real game yet. 3.3.0 has not been played there at all. In three recorded games with 2.14.0, all the same Nightmare level with a single starting word, it lost twice and won once. The win completed that word's word-alone mastery challenge, and the autopilot also finished and claimed the major quest.
 
 ## Targeting
-**Autopilot targeting: Strongest** makes it set every tower to aim at bosses first, then minibosses and elites, with the game's own setting. It is off until you turn it on, and your choice is remembered. It replaces targeting you set by hand, and the towers keep it when the autopilot stops.
+From 3.3.0 the autopilot sets every tower to **Strongest**: bosses first, then minibosses and elites, with the game's own setting. This is no longer a choice. It replaces targeting you set by hand, and the towers keep it when the autopilot stops.
 
-In simulated levels it won 442 instead of 335 of 2,000 on Abyssal, and 882 instead of 858 of 1,000 on Nightmare. That has not been confirmed in the real game. In the three games above, the two losses were with Strongest and the win without it, which is too few to say anything.
+It is one of the four things that won more simulated levels and are now always on. See [Playing with the mod](Playing-with-the-mod#how-it-decides). None of this has been confirmed in the real game yet.
 
 ## Relics
 - It never takes SCORCHED, which destroys all your towers.
@@ -29,7 +29,7 @@ On the level picker, choose 1 to 100 games, a difficulty, quick or deep search a
 
 - **Add to a list** puts up to six batches behind one click on **Start the list**.
 - **Quit the game when done** is off until you turn it on. The game then quits half a minute after the last batch, unless you choose **Keep the game open**. The result is shown on the level picker at the next start.
-- **For tests** has the targeting for the batch and **Play each level twice**, which plays the same levels two ways: targeting, starters, early wood, early income, search depth or practice battles. A few levels can't show which way is better. **By wave**, next to Nearest and Strongest, draws one of the two by chance for each wave, so the recordings show in which waves each one helps.
+- **For tests** has the targeting for the batch (Strongest unless you change it) and **Play each level twice**, which plays the same levels two ways: targeting, starters, early wood, early income, search depth or practice battles. A few levels can't show which way is better. **By wave**, next to Nearest and Strongest, draws one of the two by chance for each wave, so the recordings show in which waves each one helps.
 - **Word mastery challenges** (from librarian rank 5) makes the batch play only your major quest or score challenges, each with its word among the starters. A challenge's level is as hard as its word, so you need a word of that difficulty. Endless isn't played, and none of it counts for your words.
 - If the game's "In Background" setting is on "Reduce to 30 fps", the batch menu says so: waves played while you use another app compare less well. The result says how many waves ran slow.
 
