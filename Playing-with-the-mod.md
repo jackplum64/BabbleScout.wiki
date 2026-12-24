@@ -36,7 +36,7 @@ From 3.3.0 there is nothing to set. BabbleRack plays the way that won the most s
 
 - **Towers aim at Strongest**: bosses first, then minibosses and elites. **Play** and **Play all** set the towers they place, and the autopilot sets all of them. If you build by hand, set your towers to Strongest yourself. Plans count on it, and the panel says how many towers aren't.
 - **Wood counts for more in waves 1 to 3**, because it pays for rack space.
-- **Harvesting counts twice at first**, and as usual by the last wave.
+- **Harvesting counts twice at first**, falling to the usual by wave 8.
 - **The best three plans fight a practice battle** in the simulator, and the one that does best is recommended.
 
 | Simulated levels won | 3.2.0 as shipped | 3.3.0 |
